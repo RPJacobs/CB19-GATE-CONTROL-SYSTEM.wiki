@@ -1,3 +1,5 @@
+**Nederlands** · [English](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Serial-protocol-and-gate-status) · [Deutsch](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Serielles-Protokoll-und-Torstatus)
+
 De CB19 wisselt leesbare tekstregels uit op **9600 baud, 8 databits, geen pariteit en 1 stopbit (8N1)**. De huidige Berry-driver sluit uitgaande regels af met CRLF. Bij ontvangst herkent hij CR, LF en CRLF en bewaart hij een onvolledige regel tot het volgende stukje binnenkomt. Dat is nodig omdat één uitlezing van de UART midden in een bericht kan eindigen. [Driver](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/blob/b0db805ea3d5642ece891ce1d26f9ea07077d121/gate.be)
 
 ## Drie regels uit de oorspronkelijke meting
