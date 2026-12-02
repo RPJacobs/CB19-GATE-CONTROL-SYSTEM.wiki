@@ -1,3 +1,5 @@
+**Nederlands** · [English](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Settings-and-learning) · [Deutsch](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Einstellungen-und-Einlernen)
+
 De CB19 bewaart negentien instellingen. Op de Tasmota-startpagina staan de vertaalde waarde en de ruwe code naast elkaar. Zo kun je bijvoorbeeld **Aan, 180 s (3 min) [7]** bij F9 vergelijken met veld `9:7` in een seriële uitlezing. Open **CB19-instellingen wijzigen** (`/cb19`) om één instelling te bekijken of te wijzigen.
 
 ## Betekenis van F1 tot en met FJ
