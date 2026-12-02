@@ -1,3 +1,5 @@
+**Nederlands** · [English](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Homebridge-and-MQTT) · [Deutsch](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Homebridge-und-MQTT)
+
 De ESP en Homebridge verbinden met dezelfde MQTT-broker. **Homebridge Easy MQTT** maakt twee garagedeuraccessoires en een schakelaar zichtbaar in Apple Woning. De twee deuren vertegenwoordigen de volledige poort en het loophek. De schakelaar bedient automatisch sluiten (F9). Home Assistant kan daarnaast onafhankelijk via HTTP blijven werken. [Volledig Easy MQTT-configuratievoorbeeld](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/blob/b0db805ea3d5642ece891ce1d26f9ea07077d121/README.md#2-configure-homebridge-easy-mqtt)
 
 ## Waarden voor je eigen installatie
