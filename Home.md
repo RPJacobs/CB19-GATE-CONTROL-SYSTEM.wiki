@@ -4,7 +4,7 @@ Met dit project bedien je een TMT CB19-draaipoort lokaal. Een ESP32 neemt op de 
 
 | Wat wil je doen? | Pagina |
 | --- | --- |
-| Begrijpen hoe het protocol is achterhaald | [Reverse-engineering van TMT CHOW](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Reverse-engineering-van-TMT-CHOW) |
+| Begrijpen hoe het protocol is achterhaald | [Reverse-engineering van TMT CHOW](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Reverse%E2%80%90engineering-van-TMT-CHOW) |
 | Een seriële melding of een positiepercentage verklaren | [Serieel protocol en hekstatus](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Serieel-protocol-en-hekstatus) |
 | De ESP32 installeren, upgraden of terugzetten | [Installatie op de ESP32](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Installatie-op-de-ESP32) |
 | F1–FJ opzoeken, automatisch sluiten instellen of het hek inleren | [Instellingen en inleren](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Instellingen-en-inleren) |
