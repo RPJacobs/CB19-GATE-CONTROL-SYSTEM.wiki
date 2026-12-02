@@ -1,3 +1,5 @@
+**Nederlands** · [English](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Troubleshooting) · [Deutsch](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Fehlersuche)
+
 Begin bij de laag die je kunt waarnemen: de besturingsprint, de ESP of de app. Je kunt de meeste oorzaken van ontbrekende terugmelding onderzoeken met een stilstaand hek. Noteer bij een onverwachte stop de zichtbare hekstand, welke bediening werd gebruikt en het tijdstip. Lees het stoplog vóór een herstart, want de ESP bewaart het in werkgeheugen.
 
 | Wat zie je? | Eerste controle | Wat kun je daaruit afleiden? |
