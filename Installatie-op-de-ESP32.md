@@ -1,3 +1,5 @@
+**Nederlands** · [English](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/ESP32-installation) · [Deutsch](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Installation-auf-dem-ESP32)
+
 De huidige opstelling bestaat uit de CB19 en één ESP32 met Tasmota32. Het pakket `CB19-Gate.tapp` bevat de Berry-driver, het dashboard en de Nederlandse, Engelse en Duitse taalbestanden. Home Assistant gebruikt het dashboardpakket voor de lokale HTTP-koppeling. Voor een zelfstandige seriële/MQTT-driver is er ook een losse `gate.be`. [Release v1.1.0](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/releases/tag/v1.1.0)
 
 ## Seriële aansluiting
