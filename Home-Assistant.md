@@ -1,3 +1,5 @@
+**Nederlands** · [English](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Home-Assistant-in-English) · [Deutsch](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Home-Assistant-auf-Deutsch)
+
 Home Assistant communiceert rechtstreeks met de ESP32 over lokaal HTTP. De ESP leest de CB19 via de seriële verbinding uit. Je kunt meerdere CB19's als afzonderlijke apparaten toevoegen. Gebruik voor de ESP-app en de integratie dezelfde release, vanaf **v1.1.0**. [Installatie op de ESP32](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Installatie-op-de-ESP32) · [Release v1.1.0](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/releases/tag/v1.1.0)
 
 ## Installeren en koppelen
