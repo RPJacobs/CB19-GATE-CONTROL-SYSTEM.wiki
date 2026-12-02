@@ -1,3 +1,5 @@
+**Nederlands** · [English](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/How-we-reverse-engineered-TMT-CHOW) · [Deutsch](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Wie-wir-das-TMT-CHOW-Protokoll-entschl%C3%BCsselt-haben)
+
 Het onderzoek begon met een praktische vraag. De CHOW-app kon de poort bedienen via een externe dienst. Welke informatie wisselden de CHOW-wifimodule en de CB19 in de kast zelf uit? Als die verbinding te begrijpen was, kon de bestaande poortbesturing ook lokaal worden gebruikt. Het oorspronkelijke projectverslag van 27 oktober 2022 beschrijft de proef, met foto's en voorbeelden. [Oorspronkelijk verslag](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/blob/591d9cbed277dc1ff06a8f73e7811425e1e9c9b1/README.md)
 
 ## Twee ESP's maakten de dialoog zichtbaar
