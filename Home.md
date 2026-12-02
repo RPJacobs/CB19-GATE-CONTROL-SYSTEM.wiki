@@ -1,3 +1,5 @@
+**Nederlands** · [English](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/English) · [Deutsch](https://github.com/RPJacobs/CB19-GATE-CONTROL-SYSTEM/wiki/Deutsch)
+
 Met dit project bedien je een TMT CB19-draaipoort lokaal. Een ESP32 neemt op de seriële aansluiting de plaats in van de CHOW-wifimodule. De CB19 blijft de motoren aansturen, de ingangen bewaken en de hekstand bepalen. De ESP32 vertaalt de berichten van de print naar een webdashboard, Home Assistant en MQTT voor Homebridge.
 
 ## Wegwijs
